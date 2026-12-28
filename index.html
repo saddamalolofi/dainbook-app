@@ -6,10 +6,87 @@
   <title>دفتر الديون | Dainbook</title>
   <meta name="description" content="تطبيق دفتر الديون لتنظيم الديون والحسابات اليومية بسهولة. Debt and account management made simple.">
   <meta name="theme-color" content="#1565c0">
+  <meta name="keywords" content="دفتر الديون, إدارة الديون, حسابات يومية, Dainbook, debt manager, daily accounts">
+  <link rel="canonical" href="https://saddamalolofi.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='24' fill='%231565c0'/%3E%3Cpath d='M18 32Q38 22 57 34v54Q38 78 18 86Z' fill='white'/%3E%3Cpath d='M102 32Q82 22 63 34v54Q82 78 102 86Z' fill='white'/%3E%3Cpath d='M27 44h21M27 56h21M27 68h15M72 44h21M72 56h21M72 68h15' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "دفتر الديون",
+    "alternateName": "Dainbook",
+    "operatingSystem": "Android",
+    "applicationCategory": "FinanceApplication",
+    "softwareVersion": "1.4.0",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-16",
+    "fileSize": "15 MB",
+    "contentRating": "Everyone",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.dainbook.app&hl=ar",
+    "author": {
+      "@type": "Person",
+      "name": "Saddam",
+      "url": "https://github.com/saddamalolofi"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "هل يعمل تطبيق دفتر الديون دون اتصال بالإنترنت؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يمكن مراجعة استخدام التطبيق والميزات المتاحة على صفحة تطبيق دفتر الديون في Google Play. توفّر العمل دون اتصال يعتمد على بيانات ونطاقات الإصدار المثبت على الجهاز."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل يدعم التطبيق الدفعات الجزئية والعملات؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "راجع صفحة Google Play والإصدار المثبت على جهازك للتأكد من وجود الدفعات الجزئية والعملات في الإصدار 1.4.0."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف يمكن نسخ سجلات الديون احتياطياً؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "استخدم خيارات النسخ الاحتياطي أو التصدير المتاحة داخل التطبيق المثبت، واتبع تعليمات صفحة متجر Google Play الخاصة بالتطبيق."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هل بياناتي المالية آمنة؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "اقرأ صفحة الخصوصية المخصصة للتطبيق قبل إدخال البيانات الحساسة، وتأكد من إعدادات النسخ الاحتياطي وأذونات الجهاز."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "كيف أتواصل مع دعم التطبيق؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "يمكن التواصل والدعم الفني عبر صفحة تطبيق دفتر الديون الرسمية على Google Play."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --blue: #1565c0;
@@ -163,6 +240,34 @@
     .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
     .footer-links { display: flex; gap: 18px; }
     .footer-links a { color: #bfdbfe; }
+    .faq-list { max-width: 820px; margin: auto; display: grid; gap: 12px; }
+    .faq-list details {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(21,101,192,.05);
+    }
+    .faq-list summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 18px 20px;
+      color: var(--blue-dark);
+      font-weight: 800;
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after { content: "+"; float: inline-end; color: var(--blue); }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-answer { padding: 0 20px 18px; color: var(--muted); border-top: 1px solid #edf2f7; }
+    .faq-answer p { margin: 14px 0 0; }
+    .privacy-strip {
+      background: #eef5fc;
+      border-block: 1px solid var(--line);
+      padding: 28px 0;
+    }
+    .privacy-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .privacy-inner p { margin: 0; max-width: 760px; color: var(--muted); }
+    .privacy-inner strong { color: var(--blue-dark); }
     @media (max-width: 900px) {
       .hero-grid { grid-template-columns: 1fr; }
       .hero-card { max-width: 420px; width: 100%; margin: auto; }
@@ -182,6 +287,7 @@
       .spec-grid { grid-template-columns: 1fr; }
       .spec:nth-child(odd) { border-inline-end: 0 !important; }
       .spec:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+      .privacy-inner { flex-direction: column; align-items: flex-start; }
       .footer-inner { flex-direction: column; text-align: center; }
     }
   </style>
@@ -202,6 +308,7 @@
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#features" data-ar="المميزات" data-en="Features">المميزات</a>
         <a href="#specs" data-ar="المواصفات" data-en="Specifications">المواصفات</a>
+        <a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a>
         <a href="#download" data-ar="التحميل" data-en="Download">التحميل</a>
       </nav>
       <div class="nav-actions">
@@ -260,8 +367,8 @@
           </article>
           <article class="feature">
             <div class="icon">📒</div>
-            <h3 data-ar="تنظيم واضح" data-en="Clear organization">تنظيم واضح</h3>
-            <p data-ar="سجّل الديون والمتابعات اليومية في مكان واحد مرتب." data-en="Record debts and daily follow-ups in one organized place.">سجّل الديون والمتابعات اليومية في مكان واحد مرتب.</p>
+            <h3 data-ar="سجلات واضحة" data-en="Clear records">سجلات واضحة</h3>
+            <p data-ar="تنظيم بيانات العملاء والموردين، الديون المستحقة والمتابعات اليومية في مكان واحد." data-en="Organize customer or supplier records, outstanding debts, and daily follow-ups in one place.">تنظيم بيانات العملاء والموردين، الديون المستحقة والمتابعات اليومية في مكان واحد.</p>
           </article>
           <article class="feature">
             <div class="icon">🔄</div>
@@ -290,6 +397,47 @@
           <div class="spec"><span class="spec-label" data-ar="متطلبات النظام" data-en="Requirements">متطلبات النظام</span><strong class="spec-value">Android 7.0+</strong></div>
           <div class="spec"><span class="spec-label" data-ar="الحجم" data-en="Size">الحجم</span><strong class="spec-value">15 MB</strong></div>
           <div class="spec"><span class="spec-label" data-ar="المطور" data-en="Developer">المطور</span><strong class="spec-value">Saddam</strong></div>
+          <div class="spec"><span class="spec-label" data-ar="آخر تحديث" data-en="Last updated">آخر تحديث</span><strong class="spec-value">16 / 12 / 2026</strong></div>
+          <div class="spec"><span class="spec-label" data-ar="الدعم الفني" data-en="Support">الدعم الفني</span><strong class="spec-value"><a href="https://play.google.com/store/apps/details?id=com.dainbook.app&hl=ar" target="_blank" rel="noopener" data-ar="صفحة Google Play" data-en="Google Play page">صفحة Google Play</a></strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-strip" id="privacy">
+      <div class="container privacy-inner">
+        <p><strong data-ar="الخصوصية والبيانات:" data-en="Privacy and data:">الخصوصية والبيانات:</strong> <span data-ar="لا يجمع موقع التعريف بيانات مالية أو حسابات الديون. قبل إدخال السجلات الحساسة، راجع شرح الخصوصية والأذونات المتاحة داخل التطبيق." data-en="This informational website does not collect financial records or debt accounts. Before entering sensitive records, review the app's privacy information and device permissions.">لا يجمع موقع التعريف بيانات مالية أو حسابات الديون. قبل إدخال السجلات الحساسة، راجع شرح الخصوصية والأذونات المتاحة داخل التطبيق.</span></p>
+        <a class="btn btn-primary" href="privacy.html" data-ar="قراءة سياسة الخصوصية" data-en="Read privacy policy">قراءة سياسة الخصوصية</a>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag" data-ar="أسئلة شائعة" data-en="Frequently asked questions">أسئلة شائعة</span>
+          <h2 data-ar="إجابات سريعة" data-en="Quick answers">إجابات سريعة</h2>
+          <p data-ar="معلومات مباشرة حول الاستخدام والنسخ والخصوصية والدعم." data-en="Direct information about usage, backups, privacy, and support.">معلومات مباشرة حول الاستخدام والنسخ والخصوصية والدعم.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary data-ar="هل يدعم التطبيق العمل دون اتصال؟" data-en="Does the app work offline?">هل يدعم التطبيق العمل دون اتصال؟</summary>
+            <div class="faq-answer"><p data-ar="تحقق من ميزات الإصدار المثبت 1.4.0 وصفحة التطبيق في Google Play، لأن التوفر دون اتصال يعتمد على طريقة حفظ البيانات واستخدام الجهاز." data-en="Check version 1.4.0 and the Google Play listing for offline features, as availability depends on the app's data storage and device usage.">تحقق من ميزات الإصدار المثبت 1.4.0 وصفحة التطبيق في Google Play، لأن التوفر دون اتصال يعتمد على طريقة حفظ البيانات واستخدام الجهاز.</p></div>
+          </details>
+          <details>
+            <summary data-ar="هل يدعم دفعات جزئية وعملات مختلفة؟" data-en="Does it support partial payments and currencies?">هل يدعم دفعات جزئية وعملات مختلفة؟</summary>
+            <div class="faq-answer"><p data-ar="للتأكد من الدفعات الجزئية واختيار العملة، راجع ميزات الإصدار 1.4.0 على Google Play أو إعدادات النسخة المثبتة." data-en="To confirm partial payments and currency selection, check version 1.4.0 features on Google Play or within the installed app.">للتأكد من الدفعات الجزئية واختيار العملة، راجع ميزات الإصدار 1.4.0 على Google Play أو إعدادات النسخة المثبتة.</p></div>
+          </details>
+          <details>
+            <summary data-ar="كيف أنسخ سجلات الديون احتياطياً؟" data-en="How do I back up debt records?">كيف أنسخ سجلات الديون احتياطياً؟</summary>
+            <div class="faq-answer"><p data-ar="استخدم خيارات النسخ الاحتياطي أو التصدير داخل التطبيق، وتأكد من مكان حفظ الملف وحمايته." data-en="Use the app's backup or export options and keep the resulting file in a secure location.">استخدم خيارات النسخ الاحتياطي أو التصدير داخل التطبيق، وتأكد من مكان حفظ الملف وحمايته.</p></div>
+          </details>
+          <details>
+            <summary data-ar="هل بياناتي المالية آمنة؟" data-en="Are my financial records secure?">هل بياناتي المالية آمنة؟</summary>
+            <div class="faq-answer"><p data-ar="راجع سياسة الخصوصية وإعدادات الجهاز والأذونات قبل إدخال سجلات حساسة، ولا تشارك النسخ الاحتياطي مع جهات غير موثوقة." data-en="Review the privacy policy and device permissions before entering sensitive records, and do not share backups with untrusted parties.">راجع سياسة الخصوصية وإعدادات الجهاز والأذونات قبل إدخال سجلات حساسة، ولا تشارك النسخ الاحتياطي مع جهات غير موثوقة.</p></div>
+          </details>
+          <details>
+            <summary data-ar="كيف أتواصل مع الدعم الفني؟" data-en="How do I contact support?">كيف أتواصل مع الدعم الفني؟</summary>
+            <div class="faq-answer"><p data-ar="تواصل عبر صفحة التطبيق الرسمية على Google Play واختر قسم الدعم أو مراجعات ومعلومات المطور المتاحة." data-en="Contact support through the official Google Play page and use the developer or app support options shown there.">تواصل عبر صفحة التطبيق الرسمية على Google Play واختر قسم الدعم أو مراجعات ومعلومات المطور المتاحة.</p></div>
+          </details>
         </div>
       </div>
     </section>
@@ -310,7 +458,8 @@
       <div>© 2026 <span data-ar="دفتر الديون" data-en="Dainbook">دفتر الديون</span></div>
       <div class="footer-links">
         <a href="https://play.google.com/store/apps/details?id=com.dainbook.app&hl=ar" target="_blank" rel="noopener">Google Play</a>
-        <a href="#top" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+        <a href="privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+        <a href="https://play.google.com/store/apps/details?id=com.dainbook.app&hl=ar" target="_blank" rel="noopener" data-ar="الدعم الفني" data-en="Support">الدعم الفني</a>
       </div>
     </div>
   </footer>
